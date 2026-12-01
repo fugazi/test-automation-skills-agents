@@ -122,7 +122,7 @@ Then install the plugin:
 /plugin install test-automation-skills-agents@fugazi-test-automation
 ```
 
-This will make all 7 specialized QA agents and 10 reusable skills available in your Claude Code session.
+This will make all 7 specialized QA agents and 11 reusable skills available in your Claude Code session.
 
 **Local / development:**
 
@@ -177,6 +177,10 @@ npx skills add https://github.com/fugazi/test-automation-skills-agents --skill g
 
 ```bash
 npx skills add https://github.com/fugazi/test-automation-skills-agents --skill qa-investigation
+```
+
+```bash
+npx skills add https://github.com/fugazi/test-automation-skills-agents --skill qa-functional-testing
 ```
 
 ---
@@ -361,6 +365,7 @@ Typical triggers:
 - "Plan, organize, or optimize regression test suites" → `playwright-regression-testing`
 - "Generate ISTQB-aligned artifacts: test plan / bug report / traceability" → `qa-manual-istqb`
 - "Inspect a live page, capture evidence, or debug interactively" → `playwright-cli`
+- "Run a test case or explore a flow on staging and capture bug evidence" → `qa-functional-testing`
 - "Find the root cause of a failing or flaky test" → `qa-investigation`
 
 ### Skills catalog (this repo)
@@ -369,6 +374,7 @@ Typical triggers:
 | -------------------------------- | ------------------------------------------------------------ | ---------------------------------------------------------------------------------------- |
 | `playwright-e2e-testing`         | Versioned Playwright TypeScript UI specs                      | "Write Playwright tests for checkout with POM and stable locators."                      |
 | `playwright-cli`                 | Live browser automation via CLI (snapshot, interact, debug)  | "Open a browser, navigate to the login page, and capture a snapshot."                   |
+| `qa-functional-testing`          | Live functional & exploratory testing with evidence          | "Run test case TC-12 on staging and capture evidence of each step."                     |
 | `a11y-playwright-testing`        | WCAG 2.2 AA checks using Playwright + axe-core               | "Add automated a11y scans for auth pages and keyboard nav tests."                        |
 | `webapp-selenium-testing`        | Selenium Java automation patterns                            | "Create Selenium POM + JUnit 5 tests for login and profile update."                      |
 | `accessibility-selenium-testing` | A11y scanning with Selenium + axe-core                       | "Scan key pages for WCAG issues and generate an Allure-friendly report."                 |
