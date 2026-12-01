@@ -7,7 +7,7 @@ A tool-agnostic library of agents, instructions, and skills for QA Automation En
 | Component        | Purpose                                   | Count    |
 | ---------------- | ----------------------------------------- | -------- |
 | **Agents**       | Specialist personas for specific QA tasks | 7        |
-| **Skills**       | Procedural workflows for testing domains  | 10       |
+| **Skills**       | Procedural workflows for testing domains  | 11       |
 | **Instructions** | Rules, conventions, and standards         | 3        |
 | **References**   | Detailed technical reference material     | Multiple |
 | **Templates**    | Starter files for common test patterns    | Multiple |
@@ -33,6 +33,7 @@ Skills are activated based on what you're doing:
 - Fixing flaky tests → activates `playwright-regression-testing`
 - Creating a test plan, cases, bugs, or traceability → activates `qa-manual-istqb`
 - Exploring a live browser session → activates `playwright-cli`
+- Running a functional test case or exploratory session with evidence → activates `qa-functional-testing`
 - Running accessibility audit → activates `a11y-playwright-testing` or `accessibility-selenium-testing`
 
 ### 3. Using Agents
@@ -54,7 +55,7 @@ Agents are specialist personas you can invoke:
 ```
 test-automation-skills-agents/
 ├── agents/           # 7 agents (.agent.md)
-├── skills/           # 9 procedural workflows (SKILL.md per directory)
+├── skills/           # 11 procedural workflows (SKILL.md per directory)
 │   ├── playwright-e2e-testing/
 │   ├── webapp-selenium-testing/
 │   ├── a11y-playwright-testing/
@@ -62,6 +63,8 @@ test-automation-skills-agents/
 │   ├── playwright-regression-testing/
 │   ├── playwright-cli/
 │   ├── qa-manual-istqb/
+│   ├── qa-investigation/
+│   ├── qa-functional-testing/
 │   ├── grill-me-qa/
 │   └── api-testing/
 ├── instructions/     # 3 rules and conventions (.instructions.md)

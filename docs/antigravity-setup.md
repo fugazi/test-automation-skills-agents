@@ -96,6 +96,8 @@ To enable skill auto-discovery, list your skills in `GEMINI.md`:
 | qa-manual-istqb                | QA artifacts and ISTQB test design          |
 | grill-me-qa                    | Adversarial review of QA strategies/plans  |
 | playwright-cli                 | Browser automation via CLI                 |
+| qa-investigation               | Root-cause analysis of failing/flaky tests |
+| qa-functional-testing          | Live functional and exploratory testing    |
 ```
 
 ## Activating Skills

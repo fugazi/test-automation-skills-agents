@@ -5,6 +5,25 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [4.8.0] - 2026-11-30
+
+Adds **`qa-functional-testing`**, a skill for running functional and exploratory tests in a live browser with `playwright-cli`.
+
+### Added
+
+- **`qa-functional-testing` skill** (`skills/qa-functional-testing/SKILL.md`) — runs a test case or an exploratory session on staging or QA with `playwright-cli`. The user signs in manually in a visible window with a persistent profile; session secrets (cookies, web storage, auth headers) never enter the conversation; tracing and video start only after the login is verified; every navigation is checked against an allow-list of hosts; the run stops before any record-creating or irreversible step. Evidence goes to disk with gap-free numbering, and bugs use a built-in template with a severity scale. Single file, 253 lines.
+
+### Changed
+
+- **Catalog count** updated from 10 to 11 skills in `README.md`, `CLAUDE.md`, `docs/claude-code-setup.md`, `docs/getting-started.md`, and the plugin description.
+- **README** — added the `skills.sh` install command, a typical trigger, and a catalog row for `qa-functional-testing`.
+- **Plugin version bump** `.claude-plugin/plugin.json` `4.7.0` → `4.8.0` — so Claude Code / `npx skills update` pick up the new skill.
+
+### Fixed
+
+- **Repository tree** in `docs/getting-started.md` said 9 skills and omitted `qa-investigation`.
+- **Skills table** in `docs/antigravity-setup.md` omitted `qa-investigation`.
+
 ## [4.7.0] - 2026-11-16
 
 Cross-tool compatibility pass: portable agent tools, a corrected Claude Code guide, and the Windsurf → Devin Desktop rename.

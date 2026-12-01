@@ -8,7 +8,7 @@ Integration guide for using test-automation-skills-agents with [Claude Code](htt
 
 ### Option A (recommended): Install via the Claude Code plugin marketplace
 
-This registers all 7 agents and 10 skills with Claude Code.
+This registers all 7 agents and 11 skills with Claude Code.
 
 ```bash
 /plugin marketplace add fugazi/test-automation-skills-agents
